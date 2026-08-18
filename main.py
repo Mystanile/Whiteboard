@@ -1,3 +1,7 @@
+#Author: Mystanile
+#Created: August 2026
+
+
 import tkinter as tk
 from tkinter.colorchooser import askcolor
 from tkinter import ttk
